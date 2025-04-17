@@ -1,4 +1,3 @@
-Welcome to the PageHost wiki!
 I want to create a way to validate the state value ofer the complete lifecycle of an auth-flow.
 
 - To Do that the client must first request a state value from the server using an new endpoint
