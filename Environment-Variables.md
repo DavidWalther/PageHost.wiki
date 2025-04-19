@@ -4,7 +4,7 @@
 | :--- | :--- | :--- |
 | APPLICATION_APPLICATION_KEY | key to distinguish the application in database and cache | String |
 
-## Authentication related Secrets
+## Authentication related variables
 
 | Name | Description | Type |
 | :--- | :--- | :--- |
