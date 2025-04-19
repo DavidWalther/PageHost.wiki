@@ -1,11 +1,14 @@
 ## Variables for Application settings
 
-| Name | Description | Where used |
+| Name | Description | Type |
 | :--- | :--- | :--- |
-| APPLICATION_APPLICATION_KEY | key to distinguish the application in database and cache | |
+| APPLICATION_APPLICATION_KEY | key to distinguish the application in database and cache | String |
 
+## Authentication related Secrets
 
-| Name | Description | Where used |
+| Name | Description | Type |
 | :--- | :--- | :--- |
-| `AUTH_REGISTERED_USER_EMAL`| **Temporary** email to identify the **single** Admin user. | |
-|`AUTH_SERVER_SECRET`| used to create server tokens when creating a bearer after successful authentication | |
+| `AUTH_REGISTERED_USER_EMAL`| **Temporary** email to identify the **single** Admin user. | String(Email)|
+|`AUTH_SERVER_SECRET`| used to create server tokens when creating a bearer after successful authentication | String|
+|`GOOGLE_CLIENT_ID`| key to identify the application with Google | String |
+|`GOOGLE_CLIENT_SECRET`|secret to prove the identity with Google | String |
