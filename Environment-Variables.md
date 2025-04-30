@@ -3,12 +3,12 @@
 | Name | Description | Type |
 | :--- | :--- | :--- |
 | `APPLICATION_APPLICATION_KEY` | key to distinguish the application in database and cache | String |
-| `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres ('edit') | String[''] |
+| `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres ("edit" ) | String[''] |
 
 ## Authentication related variables
 
 | Name | Description | Type |
-| :--- | :--- | :--- |
+| :--- | :--- | :---
 | `AUTH_REGISTERED_USER_EMAIL`| **Temporary** email to identify the **single** Admin user. | String(Email)|
 |`AUTH_SERVER_SECRET`| used to create server tokens when creating a bearer after successful authentication | String|
 |`GOOGLE_CLIENT_ID`| key to identify the application with Google | String |
