@@ -2,7 +2,8 @@
 
 | Name | Description | Type |
 | :--- | :--- | :--- |
-| APPLICATION_APPLICATION_KEY | key to distinguish the application in database and cache | String |
+| `APPLICATION_APPLICATION_KEY` | key to distinguish the application in database and cache | String |
+| `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres ('edit') | String[''] |
 
 ## Authentication related variables
 
