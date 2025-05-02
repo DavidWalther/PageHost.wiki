@@ -3,7 +3,7 @@
 | Name | Description | Type |
 | :--- | :--- | :--- |
 | `APPLICATION_APPLICATION_KEY` | key to distinguish the application in database and cache | String |
-| `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres ("edit" ) | String[''] |
+| `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres. The String is parsed by JSON <br /> Example: `["edit", "create"]` | String[''] |
 
 ## Authentication related variables
 
