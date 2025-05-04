@@ -5,7 +5,7 @@
 | `APPLICATION_APPLICATION_KEY` | key to distinguish the application in database and cache | String |
 | `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres. The String is parsed by JSON <br /> Example: `["edit", "create"]` | String[''] |
 | `MOCK_DATA_ENABLE` | Disables accessing database and cache. Static data is retrieved.<br/>Values: `'true' \| 'false'` | String |
-| `LOGGING_SEVERITY_LEVEL` | controls which debug statements are printed by the server.<br/>Values: `'FINEST'\|'FINER'`  | String | 
+| `LOGGING_SEVERITY_LEVEL` | controls which debug statements are printed by the server.<br/>Values: `'FINEST'\|'FINER'\|'FINE'\|'INFO'\|'DEBUG'`  | String | 
 | `PLACEHOLDER` |  |  |
 
 
