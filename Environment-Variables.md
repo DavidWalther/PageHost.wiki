@@ -12,9 +12,9 @@
 ## Authentication related variables
 
 | Name | Description | Type |
-| :--- | :--- | :---
-| `AUTH_REGISTERED_USER_EMAIL`| **Temporary** email to identify the **single** Admin user. | String(Email)|
-|`AUTH_SERVER_SECRET`| used to create server tokens when creating a bearer after successful authentication | String|
+| :--- | :--- | :--- |
 | `AUTH_OIDC_REDIRECT_URI` | uri to be used for redirect parameter |  |
-|`GOOGLE_CLIENT_ID`| key to identify the application with Google | String |
-|`GOOGLE_CLIENT_SECRET`|secret to prove the identity with Google | String |
+| `AUTH_REGISTERED_USER_EMAIL`| **Temporary** email to identify the **single** Admin user. | String(Email) |
+| `AUTH_SERVER_SECRET` | used to create server tokens when creating a bearer after successful authentication | String |
+| `GOOGLE_CLIENT_ID` | key to identify the application with Google | String |
+| `GOOGLE_CLIENT_SECRET` |secret to prove the identity with Google | String |
