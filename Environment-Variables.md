@@ -2,11 +2,10 @@
 
 | Name | Description | Type |
 | :--- | :--- | :--- |
-| `APPLICATION_APPLICATION_KEY` | key to distinguish the application in database and cache | String |
+| `APPLICATION_APPLICATION_KEY` | A Namespace for Database and Cache to distinguish multiple applications in Database and Cache | String |
 | `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres. The String is parsed by JSON <br /> Example: `["edit", "create"]` | String[''] |
 | `MOCK_DATA_ENABLE` | Disables accessing database and cache. Static data is retrieved.<br/>Values: `'true' \| 'false'` | String |
 | `LOGGING_SEVERITY_LEVEL` | controls which debug statements are printed by the server.<br/>Values: `'FINEST'\|'FINER'\|'FINE'\|'INFO'\|'DEBUG'`  | String | 
-| `CACHE_KEY_PREFIX` |  |  |
 | `PLACEHOLDER` |  |  |
 | `PLACEHOLDER` |  |  |
 
@@ -27,6 +26,7 @@
 
 | Name | Description | Type |
 | :--- | :--- | :--- |
+| `CACHE_KEY_PREFIX` | A Second namespace inside the Cache to allow multiple Layers like 'prod', 'stage', test', ... | String |
 | `REDIS_HOST` |  |  |
 | `REDIS_PORT` |  |  |
 | `REDIS_PASSWORD` |  |  |
