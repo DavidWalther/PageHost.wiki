@@ -26,10 +26,13 @@
 
 | Name | Description | Type |
 | :--- | :--- | :--- |
+| `CACHE_CONTAINER_EXPIRATION_SECONDS` |  |  |
+| `CACHE_DATA_INCREMENT` | A Value that is included in all cache keys to allow instand recreation of all keys |  |
 | `CACHE_KEY_PREFIX` | A Second namespace inside the Cache to allow multiple Layers like 'prod', 'stage', test', ... | String |
 | `REDIS_HOST` |  |  |
 | `REDIS_PORT` |  |  |
 | `REDIS_PASSWORD` |  |  |
+| `` |  |  |
 | `` |  |  |
 
 
