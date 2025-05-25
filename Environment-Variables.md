@@ -6,6 +6,8 @@
 | `APPLICATION_ACTIVE_DMLS` | defines which DML statements are allowed towards Postgres. The String is parsed by JSON <br /> Example: `["edit", "create"]` | String[''] |
 | `MOCK_DATA_ENABLE` | Disables accessing database and cache. Static data is retrieved.<br/>Values: `'true' \| 'false'` | String |
 | `LOGGING_SEVERITY_LEVEL` | controls which debug statements are printed by the server.<br/>Values: `'FINEST'\|'FINER'\|'FINE'\|'INFO'\|'DEBUG'`  | String | 
+| `CACHE_KEY_PREFIX` |  |  |
+| `PLACEHOLDER` |  |  |
 | `PLACEHOLDER` |  |  |
 
 
@@ -18,3 +20,28 @@
 | `AUTH_SERVER_SECRET` | used to create server tokens when creating a bearer after successful authentication | String |
 | `GOOGLE_CLIENT_ID` | key to identify the application with Google | String |
 | `GOOGLE_CLIENT_SECRET` |secret to prove the identity with Google | String |
+
+## Storage related
+
+### Redis
+
+| Name | Description | Type |
+| :--- | :--- | :--- |
+| `REDIS_HOST` |  |  |
+| `REDIS_PORT` |  |  |
+| `REDIS_PASSWORD` |  |  |
+| `` |  |  |
+
+
+### Postgres
+
+| Name | Description | Type |
+| :--- | :--- | :--- |
+| `PG_LOCAL_DB` |  |  |
+| `PGDATABASE` |  |  |
+| `PGUSER` |  |  |
+| `PGPASSWORD` |  |  |
+| `ENDPOINT_ID` |  |  |
+| `PGHOST` |  |  |
+| `` |  |  |
+
