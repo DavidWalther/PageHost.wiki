@@ -14,7 +14,7 @@
 
 | Name | Description | Type |
 | :--- | :--- | :--- |
-| `AUTH_OIDC_REDIRECT_URI` | uri to be used for redirect parameter |  |
+| `AUTH_OIDC_REDIRECT_URI` (optional) | uri to be used for redirect parameter |  |
 | `AUTH_REGISTERED_USER_EMAIL`| **Temporary** email to identify the **single** Admin user. | String(Email) |
 | `AUTH_SERVER_SECRET` | used to create server tokens when creating a bearer after successful authentication | String |
 | `GOOGLE_CLIENT_ID` | key to identify the application with Google | String |
