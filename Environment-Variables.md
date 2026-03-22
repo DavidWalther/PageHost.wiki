@@ -17,6 +17,7 @@
 | :--- | :--- | :--- |
 | `AUTH_OIDC_REDIRECT_URI` (optional) | uri to be used for redirect parameter |  |
 | `AUTH_SERVER_SECRET` | used to create server tokens when creating a bearer after successful authentication | String |
+| `AUTH_JWT_LIFETIME_SECONDS` | The Lifetime of a generated JWT in Seconds | Integer |
 | `GOOGLE_CLIENT_ID` | key to identify the application with Google | String |
 | `GOOGLE_CLIENT_SECRET` |secret to prove the identity with Google | String |
 
